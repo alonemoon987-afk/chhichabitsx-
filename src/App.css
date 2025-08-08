@@ -1,0 +1,169 @@
+.header__nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+span{
+ color:  #39DB4A;
+
+}
+
+.nav__list{
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  list-style-type: none;
+}
+
+.arrow{
+width: 14.6568603515625px;
+height: 9.656854152679443px;
+left: 655px;
+opacity: 1;
+border-width: 3px;
+top: 20px;
+
+}
+
+
+nav{
+display: flex;
+align-items: center;
+gap: 30px;
+}
+
+.nav__item{
+  display: flex;
+  gap: 40px;
+  padding-left: 60px;
+  align-items: center;
+}
+
+
+.header__logo{
+  gap: 203px;
+}
+
+.search{
+  display: flex;
+  align-items: center;
+padding-left: 300px;
+}
+
+.header__contact{
+width: 190px;
+height: 50px;
+border-radius: 40px;
+background-color: #39DB4A;
+display: flex;
+align-items: center;
+text-align: center;
+padding-left: 40px;
+color: white;
+border: none;
+
+
+}
+
+
+
+h1{
+font-family: Inter;
+font-weight: 800;
+font-style: Extra Bold;
+font-size: 62px;
+line-height: 146%;
+letter-spacing: 0%;
+padding-top: 50px;
+
+}
+
+.main__p{
+  padding-top: 15px;
+  font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 26px;
+line-height: 171%;
+letter-spacing: 0%;
+
+}
+
+
+.main__button1{
+width: 160px;
+height: 60px;
+top: 728px;
+left: 153px;
+opacity: 1;
+border-radius: 40px;
+box-shadow: -2px 22px 38px 0px #8EFF9A80;
+margin-top: 15px;
+background: #39DB4A;
+color: white;
+border: none; 
+}
+
+.zz{
+  display: flex;
+  align-items: center;
+
+
+}
+
+h3{
+  font-family: Inter;
+font-size: 22px;
+margin-right: 700px;
+margin-top: 28px;
+margin-left: 20px;
+
+
+}
+
+
+.play{
+width: 60px;
+height: 50px;
+box-shadow: 6px 27px 34px 0px #0000001A;
+border-radius: 40px;
+margin-left: 280px; 
+
+border: none;
+
+
+}
+
+
+.polygon{
+  width: 16.00000000000003px;
+height: 16.00000000000003px;
+top: 747px;
+opacity: 1;
+border-radius: 3px;
+
+}
+
+
+.circle{
+  width: 550px;
+  height: 550px;
+  position: relative;
+}
+
+.women{
+width: 422px;
+height: 497px;
+opacity: 1;
+position: absolute;
+margin-left: -509px;
+margin-top: 30px;
+
+
+}
+
+
+
+
